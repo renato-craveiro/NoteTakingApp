@@ -1,0 +1,39 @@
+# Byte-compiled / Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+env/
+
+# LocalStack data / temp
+localstack-temp/
+localstack_data/
+
+# Terraform files
+*.tfstate
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+
+# Executáveis Terraform (Windows)
+*.exe
+
+# Python logs
+*.log
+
+# Docker artifacts
+*.log
+*.pid
+docker-compose.override.yml
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
