@@ -36,5 +36,16 @@ def create_note():
     table.put_item(Item=note)
     return jsonify(note), 201
 
+@app.route("/notes/<note_id>", methods=["DELETE"])
+def delete_note(note_id):
+    try:
+        table.delete_item(
+            Key={"id": note_id}
+        )
+        return jsonify({"message": "Nota deletada com sucesso"}), 200
+    except Exception as e:
+        return jsonify({"error": str(e)}), 500
+
+
 if __name__ == "__main__":
     app.run(debug=True)
